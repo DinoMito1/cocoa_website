@@ -1,6 +1,38 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+     font-size: 32px;
+}
+
 @font-face {
     font-family: "pixelFont";
     src: url("fonts/augiepixelfont.ttf") format("truetype");
+}
+
+h1 {
+    margin-left: 8px;
+    margin-left: 8px;
+    margin-top: 16px;
+    font-size: 145px;
+    font-weight: normal;
+    padding-left: 12vw;
+    transform: translate(0%,0%);
+}
+
+h2 {
+    margin: 8px;
+}
+
+h3 {
+    margin: 8px;
+}
+
+p {
+    margin: 8px;
+}
+
+div {
+    margin: 8px;
 }
 
 .box {
@@ -8,8 +40,43 @@
     color: rgb(2, 4, 80);
 }
 
-.image-container{
+.image-container {
     position: relative;
     width: 100%;
     height: 500px;
 }
+
+#topBannerThing {
+    background-color: rgb(27, 20, 86);
+    width: 100vw;
+    height: 29vw;
+    margin: 0px;
+    border: 10px, solid, rgb(82, 155, 251);
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+#mainImg {
+    object-fit: contain;
+    image-rendering: pixelated;
+    width: 30vw;
+    max-height: 70vh;
+    padding: 0;
+    margin-left: 15px;
+    margin-top: 5px;
+}
+
+#nameImg {
+    object-fit: contain;
+    image-rendering: pixelated;
+    width: 65vw;
+    height: auto;
+    max-height: 60vh;
+    position: absolute;
+    padding-top: 6%;
+    padding-left: 1vw;
+}
+
+/* #aboutMe {
+
+} */
